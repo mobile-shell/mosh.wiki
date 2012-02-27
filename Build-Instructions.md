@@ -9,8 +9,8 @@ Notes:
 
 Via homebrew: (here, have a formula. It seems to work)
 
-require 'formula'
-
+    require 'formula'
+    
     class Mosh < Formula
       url 'https://github.com/quentinmit/mosh/tarball/ac7cd3aa2bcaf04b1b8fdbb2d41289039ca94550'
       #homepage 'http://mosh.mit.edu/'
