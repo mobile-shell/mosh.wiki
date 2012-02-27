@@ -25,3 +25,7 @@ Quick notes. Adapt to your needs...
 You can build with clang++. It may or may not help.
 
     CXX=clang++
+
+# Athena #
+
+You don't need to build here. It's in the `mosh-project` locker. `--server='athrun mosh_project mosh-server'`
