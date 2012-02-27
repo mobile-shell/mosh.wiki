@@ -1,0 +1,20 @@
+Some build notes for various platforms.
+
+# OSX #
+
+Notes:
+
+ * As of 2012.02.27
+ * May require Lion
+
+Quick notes. Adapt to your needs...
+
+    brew install protobuf
+    brew install boost
+    git clone https://github.com/quentinmit/mosh.git
+    cd mosh
+    perl -pi -e 's{^AC_PREREQ.*}{AC_PREREQ([2.61])}' configure.ac
+    ./autogen.sh
+    ./configure
+    make
+    make install
