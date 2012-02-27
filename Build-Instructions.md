@@ -16,6 +16,7 @@ Quick notes. Adapt to your needs...
     perl -pi -e 's{^AC_PREREQ.*}{AC_PREREQ([2.61])}' configure.ac
     ./autogen.sh
     ./configure
+    perl -pi -e 's{-Werror}{}' src/frontend/Makefile
     make
     make install
 
