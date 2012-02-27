@@ -5,7 +5,7 @@ Some build notes for various platforms.
 Notes:
 
  * As of 2012.02.27
- * May require Lion
+ * Tested on Snow Leopard and Lion
 
 Quick notes. Adapt to your needs...
 
