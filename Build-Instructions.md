@@ -18,3 +18,9 @@ Quick notes. Adapt to your needs...
     ./configure
     make
     make install
+
+## Clang ##
+
+You can build with clang++. It may or may not help.
+
+    CXX=clang++
