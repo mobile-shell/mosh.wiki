@@ -6,6 +6,8 @@ Notes:
 
  * As of 2012.02.27
  * Tested on Snow Leopard and Lion
+ * `clang++` works.
+ * `g++` and `llvm-g++` have an issue with boost that require you to remove the `-Werror` from the build.
 
 Via homebrew: (here, have a formula. It seems to work)
 
@@ -40,9 +42,11 @@ Or Manually: (adapt as needed)
 
     brew install protobuf
     brew install boost
-    git clone https://github.com/quentinmit/mosh.git
+    brew install pkg-config
+
+    git clone https://github.com/keithw/mosh.git
     cd mosh
-    perl -pi -e 's{^AC_PREREQ.*}{AC_PREREQ([2.61])}' configure.ac
+    git checkout macosx-wip
     ./autogen.sh
     ./configure
     perl -pi -e 's{-Werror}{}' src/frontend/Makefile
