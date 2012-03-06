@@ -20,7 +20,7 @@ Via homebrew: (here, have a formula. It seems to work)
       md5 '328edd001ea64cb4c17eacdf91ab8087'
       depends_on 'protobuf'
       depends_on 'boost'
-      depsnds_on 'pkg-config'
+      depends_on 'pkg-config'
     
       def install
         # configure.ac erroniously specifies a too-new version of
