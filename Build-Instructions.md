@@ -9,7 +9,7 @@ Notes:
  * `clang++` works.
  * `g++` and `llvm-g++` have an issue with boost that require you to remove the `-Werror` from the build.
 
-A homebrew recipe may be found in https://github.com/directionless/homebrew/blob/master/Library/Formula/mosh.rb
+A homebrew recipe may be found in https://github.com/directionless/homebrew/blob/master/Library/Formula/mobile-shell.rb
 
 Or Manually: (adapt as needed)
 
