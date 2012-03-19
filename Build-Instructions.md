@@ -1,4 +1,4 @@
-Some build notes for various platforms.
+Most of this is noted in the main README. But here are some additional bits.
 
 # OSX #
 
