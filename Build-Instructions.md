@@ -23,3 +23,13 @@ Manually: (adapt as needed)
 # Athena #
 
 You don't need to build here. It's in the `mosh-project` locker. `--server='athrun mosh_project mosh-server'`
+
+# Debian 6.0 Stable (squeeze)#
+
+Nobody's packaged mosh for Debian stable yet.  In lieu of doing so myself, here is the quick list of packages I found I needed to install before mosh would compile, and run:
+
+apt-get install protobuf-compiler libprotobuf-dev libutempter-dev libboost-dev libio-pty-perl
+
+Notes:
+- libio-pty-perl is not needed for compilation/installation, just runtime
+- I installed all of the libboost-*1.42-dev pkgs as well, but I'm guessing libboost-dev is the minimum needed
