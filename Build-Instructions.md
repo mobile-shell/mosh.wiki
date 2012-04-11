@@ -33,3 +33,13 @@ apt-get install protobuf-compiler libprotobuf-dev libutempter-dev libboost-dev l
 Notes:
 - libio-pty-perl is not needed for compilation/installation, just runtime
 - I installed all of the libboost-*1.42-dev pkgs as well, but I'm guessing libboost-dev is the minimum needed
+
+# Amazon Linux AMI #
+
+In case you want to install [mosh](http://mosh.mit.edu) on an [Amazon Linux AMI](http://aws.amazon.com/amazon-linux-ami/):
+
+1. [Enable the EPEL repository](http://aws.amazon.com/amazon-linux-ami/faqs/#epel).
+2. `sudo yum install protobuf-compiler protobuf-devel libutempter-devel ncurses ncurses-devel zlib-devel boost-devel`
+3. Download the latest release from [http://mosh.mit.edu](http://mosh.mit.edu), unzip, and `./configure`, `make`, `sudo make install`.
+
+Some of the `yum` packages may be unnecessary, but this worked for me.
