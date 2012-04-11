@@ -1,2 +1,2 @@
-[[Build-Instructions]]
-[[]Distribution specific installation]
+* [[Build-Instructions]]
+* [[Distribution specific installation]]
