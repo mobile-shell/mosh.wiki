@@ -34,6 +34,21 @@ Notes:
 - libio-pty-perl is not needed for compilation/installation, just runtime
 - I installed all of the libboost-*1.42-dev pkgs as well, but I'm guessing libboost-dev is the minimum needed
 
+# Ubuntu #
+
+    sudo apt-get install automake libtool g++ protobuf-compiler libprotobuf-dev libboost-dev libutempter-dev libncurses5-dev zlib1g-dev libio-pty-perl
+
+    git clone https://github.com/keithw/mosh.git
+    cd mosh
+    ./autogen.sh
+    ./configure
+    make
+    make install
+
+Notes:
+- `mosh-server` and `mosh-cliend` will be in `src/frontend/`
+- libio-pty-perl is not needed for compilation/installation, just runtime
+
 # Amazon Linux AMI #
 
 In case you want to install [mosh](http://mosh.mit.edu) on an [Amazon Linux AMI](http://aws.amazon.com/amazon-linux-ami/):
