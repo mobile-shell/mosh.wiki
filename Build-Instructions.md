@@ -31,8 +31,9 @@ Nobody's packaged mosh for Debian stable yet.  In lieu of doing so myself, here 
 apt-get install protobuf-compiler libprotobuf-dev libutempter-dev libboost-dev libio-pty-perl pkg-conf
 
 Notes:
-- libio-pty-perl is not needed for compilation/installation, just runtime
-- I installed all of the libboost-*1.42-dev pkgs as well, but I'm guessing libboost-dev is the minimum needed
+
+ * `libio-pty-perl` is not needed for compilation/installation, just runtime
+ * I installed all of the libboost-*1.42-dev pkgs as well, but I'm guessing libboost-dev is the minimum needed
 
 # Ubuntu #
 
@@ -46,8 +47,9 @@ Notes:
     make install
 
 Notes:
-- `mosh-server` and `mosh-cliend` will be in `src/frontend/`
-- libio-pty-perl is not needed for compilation/installation, just runtime
+
+ * `libio-pty-perl` is not needed for compilation/installation, just runtime
+ * `mosh-server` and `mosh-client` will be in `src/frontend/`
 
 # Amazon Linux AMI #
 
