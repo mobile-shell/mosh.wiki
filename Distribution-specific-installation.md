@@ -1,4 +1,4 @@
 ## Exherbo
 
-    # cave resolve -x repository/roidelapluie
-    # cave resolve -x net-misc/mosh`
+`# cave resolve -x repository/roidelapluie
+# cave resolve -x net-misc/mosh`
