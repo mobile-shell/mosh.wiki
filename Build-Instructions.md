@@ -60,3 +60,5 @@ In case you want to install [mosh](http://mosh.mit.edu) on an [Amazon Linux AMI]
 3. Download the latest release from [http://mosh.mit.edu](http://mosh.mit.edu), unzip, and `./configure`, `make`, `sudo make install`.
 
 Some of the `yum` packages may be unnecessary, but this worked for me.
+
+Note that you'll also have to open up ports 60000-61000. On EC2, you can do this through the AWS management console under EC2 > Security Groups.
