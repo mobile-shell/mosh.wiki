@@ -11,6 +11,8 @@ These are not officially endorsed by the Mosh team, and may have unknown problem
 
 [Instructions here](http://talk.maemo.org/showthread.php?t=83570)
 
+[Package here](http://23.fi/moshn9/)
+
 
 ## Cygwin on Windows
 
