@@ -1,5 +1,7 @@
 Most of this is noted in the main README. But here are some additional bits.
 
+**As of Mosh 1.2, Boost is no longer needed.**
+
 # OSX #
 
  * Should be in ports as "mosh" and homebrew as "mobile-shell"
