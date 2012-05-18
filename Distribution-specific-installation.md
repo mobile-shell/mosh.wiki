@@ -4,8 +4,12 @@ These are not officially endorsed by the Mosh team, and may have unknown problem
 1. # cave resolve -x repository/roidelapluie
 1. # cave resolve -x net-misc/mosh
 
-## MeeGo, for Nokia N9
+## Slackware
+Mosh can now be installed by Slackware users via the Slackbuilds repository, using the following command:
+* # sbopkg -ki 'pysetuptools protobuf perl-IO-Tty mosh'
 
+
+## MeeGo, for Nokia N9
 * [Instructions here](http://talk.maemo.org/showthread.php?t=83570)
 * [Package here](http://23.fi/moshn9/)
 
