@@ -1,5 +1,10 @@
 These are not officially endorsed by the Mosh team, and may have unknown problems. See also the [supported operating systems](http://mosh.mit.edu/#getting) on the Mosh web site.
 
+## Debian Squeeze via Debian Backports
+1. Add the backports repository as [explained on the backports website](http://backports-master.debian.org/Instructions/)
+2. `# apt-get update`
+3. `# apt-get install mosh`
+
 ## Exherbo
 1. # cave resolve -x repository/roidelapluie
 1. # cave resolve -x net-misc/mosh
