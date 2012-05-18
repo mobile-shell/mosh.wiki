@@ -6,12 +6,12 @@ These are not officially endorsed by the Mosh team, and may have unknown problem
 3. `# apt-get install mosh`
 
 ## Exherbo
-1. # cave resolve -x repository/roidelapluie
-1. # cave resolve -x net-misc/mosh
+1. `# cave resolve -x repository/roidelapluie`
+1. `# cave resolve -x net-misc/mosh`
 
 ## Slackware
 Mosh can now be installed by Slackware users via the Slackbuilds repository, using the following command:
-* # sbopkg -ki 'pysetuptools protobuf perl-IO-Tty mosh'
+* `# sbopkg -ki 'pysetuptools protobuf perl-IO-Tty mosh'`
 
 
 ## MeeGo, for Nokia N9
