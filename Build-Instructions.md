@@ -24,7 +24,7 @@ Manually: (adapt as needed)
 
 # Athena #
 
-You don't need to build here. It's in the `mosh-project` locker. `--server='athrun mosh_project mosh-server'`
+You don't need to build here. It's in the `mosh_project` locker. `--server='athrun mosh_project mosh-server'`
 
 # Debian 6.0 Stable (squeeze)#
 
