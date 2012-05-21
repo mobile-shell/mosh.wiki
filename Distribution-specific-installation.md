@@ -9,6 +9,10 @@ These are not officially endorsed by the Mosh team, and may have unknown problem
 1. `# cave resolve -x repository/roidelapluie`
 1. `# cave resolve -x net-misc/mosh`
 
+## Mageia
+Mosh is available in Mageia 2. You can install it with the following command :
+* `# urpmi mosh`
+
 ## Slackware
 Mosh can now be installed by Slackware users via the Slackbuilds repository, using the following command:
 * `# sbopkg -ki 'pysetuptools protobuf perl-IO-Tty mosh'`
