@@ -25,3 +25,6 @@ Mosh can now be installed by Slackware users via the Slackbuilds repository, usi
 ## Cygwin on Windows
 
 * [Instructions here](https://gist.github.com/2349067)
+
+## Source Mage GNU/Linux
+* `# cast mosh`
