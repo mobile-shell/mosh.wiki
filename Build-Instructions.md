@@ -57,6 +57,6 @@ Notes:
 
 There are now packages in the EPEL repository for Amazon Linux AMI images. You can install with one command like this:
 
-`sudo yum --enablerepo=epel install -y mosh
+`sudo yum --enablerepo=epel install -y mosh`
 
 Note that you'll also have to open up ports 60000-61000. On EC2, you can do this through the AWS management console under EC2 > Security Groups.
