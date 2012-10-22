@@ -9,6 +9,10 @@ These are not officially endorsed by the Mosh team, and may have unknown problem
 1. `# cave resolve -x repository/roidelapluie`
 1. `# cave resolve -x net-misc/mosh`
 
+## Fink (OS X)
+Mosh is available for OS X 10.5+.  You can install it with the following command:
+* `# fink install mosh`
+
 ## Mageia
 Mosh is available in Mageia 2. You can install it with the following command :
 * `# urpmi mosh`
