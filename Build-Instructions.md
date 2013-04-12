@@ -59,4 +59,15 @@ There are now packages in the EPEL repository for Amazon Linux AMI images. You c
 
 `sudo yum --enablerepo=epel install -y mosh`
 
+(although, this is broken as of Amazon Linux version 2013.03)
+```
+---> Package mosh.x86_64 0:1.2.3-1.el6 will be installed
+--> Processing Dependency: libprotobuf.so.6()(64bit) for package: mosh-1.2.3-1.el6.x86_64
+--> Finished Dependency Resolution
+Error: Package: mosh-1.2.3-1.el6.x86_64 (epel)
+           Requires: libprotobuf.so.6()(64bit)
+ You could try using --skip-broken to work around the problem
+ You could try running: rpm -Va --nofiles --nodigest
+```
+
 Note that you'll also have to open up ports 60000-61000. On EC2, you can do this through the AWS management console under EC2 > Security Groups.
