@@ -30,7 +30,7 @@ You don't need to build here. It's in the `mosh_project` locker. `--server='athr
 
 Nobody's packaged mosh for Debian stable yet.  In lieu of doing so myself, here is the quick list of packages I found I needed to install before mosh would compile, and run:
 
-    apt-get install protobuf-compiler libprotobuf-dev libutempter-dev libboost-dev libio-pty-perl pkg-config
+    apt-get install protobuf-compiler libprotobuf-dev libutempter-dev libboost-dev libio-pty-perl libssl-dev pkg-config
 
 Notes:
 
