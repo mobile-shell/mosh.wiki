@@ -39,7 +39,7 @@ Notes:
 
 # Ubuntu #
 
-    sudo apt-get install automake libtool g++ protobuf-compiler libprotobuf-dev libboost-dev libutempter-dev libncurses5-dev zlib1g-dev libio-pty-perl
+    sudo apt-get install automake libtool g++ protobuf-compiler libprotobuf-dev libboost-dev libutempter-dev libncurses5-dev zlib1g-dev libio-pty-perl libssl-dev
 
     git clone https://github.com/keithw/mosh.git
     cd mosh
