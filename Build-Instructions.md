@@ -14,6 +14,7 @@ Manually: (adapt as needed)
     brew install protobuf
     brew install boost
     brew install pkg-config
+    brew install automake
 
     git clone https://github.com/keithw/mosh.git
     cd mosh
@@ -70,4 +71,4 @@ Error: Package: mosh-1.2.3-1.el6.x86_64 (epel)
  You could try running: rpm -Va --nofiles --nodigest
 ```
 
-Note that you'll also have to open up ports 60000-61000. On EC2, you can do this through the AWS management console under EC2 > Security Groups.
+Note that you'll also have to open up UDP ports 60000-61000. On EC2, you can do this through the AWS management console under EC2 > Security Groups.
