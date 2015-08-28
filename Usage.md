@@ -1,6 +1,6 @@
 Mosh use cases
 
-# TTY commands like *tmux* and *screen*
+### TTY commands like *tmux* and *screen*
 
 without params
 
@@ -14,10 +14,10 @@ advances usage
 
 `mosh server_alias -- sh -c 'tmux a -t pairing || tmux new -s pairing'`
 
-# Non-TTY commands
+### Non-TTY commands
 
 It depends on volume of output.
 
-# Pipes
+### Pipes
 
 Probably the best way is to use regular _SSH_
