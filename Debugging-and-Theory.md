@@ -14,6 +14,19 @@ The very first packet sent will come from `mosh-client`.  It will be a UDP packe
 
 This page attempts to list some common issues you might see with mosh, and some steps to debug them.
 
+## General hangs on connection ##
+
+When there are problems remotely running the `mosh-server` process, it can appear that mosh hangs, exits immediately without doing anything, or other non-descriptive failure modes.
+
+The first thing to try is to ssh to the remote machine in a manner similar to mosh:
+
+```
+ssh -S none -o ProxyCommand='mosh --fake-proxy -- %h %p' -n -tt user@server.com -- 'mosh-server new'
+```
+
+One common problem is a dot file (.cshrc, .bashrc, etc) that prints things when a new shell is launched.  Since `mosh` expects to read something from stdout, this can get confuse mosh)
+
+
 ## Nothing received from server on UDP port 60001
 
 This, and other similar messages, indicate some type of network problem that is preventing `mosh-client` and `mosh-server` from exchanging packets. One way to debug this is with the `netcat` utility (sometimes called `nc`).  Another way is with `tcpdump`.
