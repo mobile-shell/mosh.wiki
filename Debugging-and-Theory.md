@@ -24,7 +24,7 @@ The first thing to try is to ssh to the remote machine in a manner similar to mo
 ssh -S none -o ProxyCommand='mosh --fake-proxy -- %h %p' -n -tt user@server.com -- 'mosh-server new'
 ```
 
-One common problem is a dot file (.cshrc, .bashrc, etc) that prints things when a new shell is launched.  Since `mosh` expects to read something from stdout, this can get confuse mosh)
+One common problem is a dot file (.cshrc, .bashrc, etc) that prints things when a new shell is launched.  Since `mosh` expects to read something from stdout, this can get confuse mosh).  Note: be sure to check both the client and the server!
 
 
 ## Nothing received from server on UDP port 60001
