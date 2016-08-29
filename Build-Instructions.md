@@ -54,6 +54,16 @@ Notes:
  * `libio-pty-perl` is not needed for compilation/installation, just runtime
  * `mosh-server` and `mosh-client` will be in `src/frontend/`
 
+# CentOS #
+
+    yum install -y protobuf-devel ncurses-devel zlib-devel openssl-devel
+    git clone https://github.com/mobile-shell/mosh.git
+    cd mosh
+    ./autogen.sh
+    ./configure
+    make
+    make install
+
 # Amazon Linux AMI #
 
 There are now packages in the EPEL repository for Amazon Linux AMI images. You can install with one command like this:
