@@ -82,3 +82,11 @@ Error: Package: mosh-1.2.3-1.el6.x86_64 (epel)
 ```
 
 Note that you'll also have to open up UDP ports 60000-61000. On EC2, you can do this through the AWS management console under EC2 > Security Groups.
+
+# Building into home directory
+
+It's possible to build mosh (and all of its prereqs) into a custom prefix, like your home directory.  This can
+be useful if you don't have root on your client/server.  The following script will download mosh, tmux, and all
+the prereqs, and build them into a custom prefix:
+
+https://gist.github.com/eminence/85961d47244a140fde89314837d0db0a
