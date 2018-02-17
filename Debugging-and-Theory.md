@@ -42,9 +42,11 @@ TODO: put something here
 On the server machine, pick an unused port number (TODO: how to use netstat to confirm port is not in use), and tell netcat to listen on that port number.  `-4` means use IPv4 only, `-l` mean to listen for connections, `-u` means to use UDP, and `-v` means to be verbose.
 
 ```
-achin@svr$ nc -4 -u -l -v -p 60013
+achin@svr$ nc -4 -u -l -v 60013
 nc: listening on 0.0.0.0 60013 ...
 ```
+
+(Note: some versions of netcat will require the `-p` argument to specify a port number)
 
 At this point, netcat is now bound to port 60010, and will print out any data it receives.
 
