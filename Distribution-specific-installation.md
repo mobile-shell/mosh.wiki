@@ -32,3 +32,7 @@ Mosh can now be installed by Slackware users via the Slackbuilds repository, usi
 
 ## Source Mage GNU/Linux
 * `# cast mosh`
+
+## OpenWrt
+* Not available via `opkg` yet, you can compile for your architecture with this [Makefile](https://github.com/Strykar/openwrt_packages/tree/master/mosh).
+* Guide for creating a [single package](https://openwrt.org/docs/guide-developer/single.package).
