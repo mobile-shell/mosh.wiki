@@ -83,6 +83,45 @@ Error: Package: mosh-1.2.3-1.el6.x86_64 (epel)
 
 Note that you'll also have to open up UDP ports 60000-61000. On EC2, you can do this through the AWS management console under EC2 > Security Groups.
 
+# OpenWrt #
+Mosh is currently not in OpenWrt packages, but can be easily built for your hardware with this [Makefile](https://github.com/Strykar/openwrt_packages/blob/master/mosh/Makefile).<br/> Compiling a custom build of OpenWrt or even a single package requires some dependencies.<br/> If you haven't compiled OpenWrt or its packages, follow https://openwrt.org/docs/guide-user/additional-software/beginners-build-guide
+
+On Ubuntu 18.04 or later you could:
+
+    sudo apt install build-essential libncursesw5-dev python unzip
+    git clone https://github.com/openwrt/openwrt.git
+    cd openwrt
+
+Download the Makefile into your feeds, symlink it and update feeds. See https://openwrt.org/docs/guide-developer/single.package
+
+    mkdir feeds/packages/net/mosh
+    wget -O feeds/packages/net/mosh/Makefile https://raw.githubusercontent.com/Strykar/openwrt_packages/master/mosh/Makefile
+    ln -s feeds/packages/net/mosh package/feeds/packages/mosh
+    ./scripts/feeds update -a
+    ./scripts/feeds install -a
+
+Change to the tag/branch appropriate for the OpenWrt version you are currently running and ready your toolchain for cross compiling. View a list with `git tag` and `git branch`. For example:
+
+    git -b v18.06.5
+    make tools/install
+    make toolchain/install
+    make menuconfig
+
+In the very least choose the appropriate...
+
+    Target System
+    Subtarget
+    Target Profile
+
+..for your hardware, for example - `x86-64 generic`.
+
+Next, navigate to `Network` and scroll down to select (Press `M` or `Spacebar`) `mosh-client` and `mosh-server`.<br/> `Exit`, `Save` (to the default `.config`) and `Exit` to exit `menuconfig`.
+
+    make package/mosh/compile
+
+Once the compile finishes, you can find the built packages for your selected hardware under `bin/packages/$ARCH/packages/`<br/> Copy/SCP them over to your OpenWrt router and install them, for example<br/> `opkg install ./mosh-client_1.3.2-1_x86_64.ipk ./mosh-server_1.3.2-1_x86_64.ipk`.<br/> Accept UDP connections to ports 60000-60050 as required and `mosh` is ready to use.
+
+
 # Building into home directory
 
 It's possible to build mosh (and all of its prereqs) into a custom prefix, like your home directory.  This can
