@@ -16,7 +16,7 @@ Manually: (adapt as needed)
     brew install pkg-config
     brew install automake
 
-    git clone https://github.com/keithw/mosh.git
+    git clone https://github.com/mobile-shell/mosh.git
     cd mosh
     ./autogen.sh
     ./configure
