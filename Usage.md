@@ -14,6 +14,11 @@ advances usage
 
 `mosh server_alias -- sh -c 'tmux a -t pairing || tmux new -s pairing'`
 
+Works on a Synology NAS connecting to a tmux session automatically (similar to screen -R) 
+
+`mosh --no-init --ssh="ssh -i public.key" --server=/remote/path/to/mosh-server user@server -- sh -c "/remote/path/to/tmux ls | grep -vq attached && /remote/path/to/tmux a || /remote/path/to/tmux
+new"`
+
 ### Non-TTY commands
 
 It depends on volume of output.
