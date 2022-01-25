@@ -18,6 +18,11 @@ This page attempts to list some common issues you might see with mosh, and some 
 
 When there are problems remotely running the `mosh-server` process, it can appear that mosh hangs, exits immediately without doing anything, or other non-descriptive failure modes.
 
+Example exiting immediately:
+```
+/usr/local/bin/mosh: Did not find mosh server startup message. (Have you installed mosh on your server?)
+```
+
 The first thing to try is to ssh to the remote machine in a manner similar to mosh:
 
 ```
